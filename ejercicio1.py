@@ -58,3 +58,6 @@ total = valor_final_medicamento + valor_final_despacho
 print(f"El valor de medicamentos es: {valor_final_medicamento}")
 print(f"El valor del despacho es: {valor_final_despacho}")
 print(f"El valor total es: {total}")
+
+
+print("Super mejora del proyecto del otro colega")
